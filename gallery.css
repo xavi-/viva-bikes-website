@@ -49,6 +49,7 @@
 		padding: 6px 16px;
 		font-family: anton, sans-serif;
 		font-size: 16px;
+		font-weight: 400;
 		cursor: pointer;
 	}
 	.filter-btn.is-active,
