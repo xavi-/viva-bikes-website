@@ -1,0 +1,36 @@
+@layer page {
+	.page-section {
+		overflow-x: clip;
+	}
+	.vision-section {
+		position: relative;
+		left: 59px;
+		width: 862px;
+		margin-top: 61px;
+		margin-bottom: 42px;
+		margin-left: calc(50% - 490px);
+	}
+	.vision-heading {
+		display: block;
+		color: rgb(244, 88, 48);
+		font-family: "fredericka the great", fantasy;
+		font-size: 30px;
+		font-weight: 400;
+		line-height: normal;
+		margin: 36px 0 28px;
+	}
+	.vision-heading:first-child {
+		margin-top: 0;
+	}
+	.vision-list,
+	.vision-list-2 {
+		color: rgb(255, 255, 255);
+		font-family: "open sans", sans-serif;
+		font-size: 18px;
+		margin: 0 0 0 0.5em;
+		padding-left: 1.3em;
+	}
+	.vision-list {
+		text-align: justify;
+	}
+}

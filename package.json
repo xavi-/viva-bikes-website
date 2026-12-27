@@ -1,0 +1,9 @@
+{
+	"name": "viva-bikes-website",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"start": "node scripts/serve.ts",
+		"build:gallery": "node scripts/build-gallery.ts"
+	}
+}

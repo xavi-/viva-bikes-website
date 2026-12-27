@@ -1,0 +1,131 @@
+@font-face { font-family: anton; src: url("assets/23aab0b2692a0c89eb7997d3c7cf5bda41276d6cd4ab6cc0edc3edfcece32b09.woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "open sans"; src: url("assets/ce39fe93a4c5179c0d53a4bdc2a378bdd713cdcfd15d812b0e26694d7f6d9867.woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "fredericka the great"; src: url("assets/b41f3633ba70aaa1e2fbc799371663c85f4bf29cfaf8dcfb2ef10e850fda4cb9.woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+
+@layer theme {
+	:root {
+		--font-family: Arial, Helvetica, sans-serif;
+		--font-heading: "open sans", sans-serif;
+		--color-bg-main: rgba(0, 0, 0, 0);
+		--color-text-main: rgb(0, 0, 0);
+	}
+}
+
+@layer page {
+	body {
+		margin: 0;
+		display: block;
+		min-width: 0;
+		min-height: 0;
+		color: rgb(0, 0, 0);
+		font-family: Arial, Helvetica, sans-serif;
+		font-size: 10px;
+		font-weight: 400;
+		line-height: normal;
+		overflow: auto scroll;
+		height: 100%;
+	}
+	.page-group {
+		position: relative;
+	}
+	.page-shape {
+		position: absolute;
+		width: 100%;
+		min-width: 980px;
+		height: 100%;
+		background-color: rgb(0, 183, 177);
+	}
+	.page-group-2 {
+		min-width: 980px;
+	}
+	.header-group {
+		position: relative;
+		background-color: rgb(0, 85, 81);
+		box-shadow: rgba(0, 0, 0, 0.7) 0px 0px 5px 0px;
+	}
+	.header-shape {
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		width: 980px;
+		margin-left: calc(50% - 490px);
+		background-color: rgb(0, 85, 81);
+	}
+	.shared-group {
+		display: grid;
+	}
+	.nav-menu {
+		position: relative;
+		left: 55px;
+		width: 651px;
+		margin-top: 33px;
+		margin-bottom: 8px;
+		margin-left: calc(50% - 490px);
+	}
+	.nav-list {
+		text-wrap-mode: nowrap;
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+	.nav-item,
+	.nav-item-2,
+	.nav-item-3,
+	.nav-item-4,
+	.nav-item-5 {
+		display: inline-block;
+		height: 25px;
+		font-family: anton, sans-serif;
+		font-size: 20px;
+		line-height: 28px;
+		cursor: pointer;
+	}
+	.nav-item,
+	.nav-item-2 { width: 128px; }
+	.nav-item-3 { width: 131px; }
+	.nav-item-4 { width: 137px; }
+	.nav-item-5 { width: 127px; }
+	.nav-link {
+		display: block;
+		height: 100%;
+		padding-left: 5px;
+		text-decoration: none;
+	}
+	.nav-link:hover {
+		text-decoration: none;
+	}
+	.nav-text,
+	.nav-text-2,
+	.nav-text-3,
+	.nav-text-4,
+	.nav-text-5 {
+		color: rgb(244, 88, 48);
+		transition: color 0.4s;
+		cursor: pointer;
+		padding-left: 10px;
+		margin: 0;
+	}
+	.footer-group {
+		position: relative;
+		background-color: rgb(255, 255, 255);
+	}
+	.footer-shape {
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		width: 980px;
+		margin-left: calc(50% - 490px);
+		background-color: rgb(255, 255, 255);
+	}
+	.footer-text {
+		color: rgb(51, 51, 51);
+		font-family: arial, "ｍｓ ｐゴシック", "ms pgothic", 돋움, dotum, helvetica, sans-serif;
+		font-size: 13px;
+		margin-top: 21px;
+		margin-bottom: 66px;
+		margin-left: calc(50% - 490px);
+		position: relative;
+		left: 60px;
+		width: 420px;
+	}
+}

@@ -1,0 +1,86 @@
+@layer theme {
+	:root { --h1-size: 40px; }
+}
+
+@layer page {
+	.page-shape {
+		background-color: rgb(0, 85, 81);
+	}
+	.media-coverage-section {
+		position: relative;
+		background-color: rgb(0, 183, 177);
+		padding-top: 81px;
+		padding-bottom: 81px;
+	}
+	.media-coverage-heading {
+		font-family: "open sans", sans-serif;
+		font-size: 40px;
+		font-weight: 400;
+		text-align: center;
+		margin-bottom: 61px;
+		margin-left: calc(50% - 490px);
+		position: relative;
+		left: 256px;
+		width: 468px;
+	}
+	.media-coverage-accent {
+		color: rgb(255, 255, 255);
+		font-family: "fredericka the great", fantasy;
+		font-size: 40px;
+	}
+	.media-coverage-group {
+		margin-left: calc(50% - 490px);
+		position: relative;
+		left: 205px;
+		width: 570px;
+		gap: 28px;
+	}
+	.media-coverage-group-2 {
+		width: 570px;
+		background-color: rgba(0, 122, 118, 0.8);
+	}
+	.media-coverage-link {
+		display: block;
+		width: 452px;
+		height: 317px;
+		margin-top: 28px;
+		margin-bottom: 14px;
+		position: relative;
+		left: 59px;
+	}
+	.media-coverage-image,
+	.media-coverage-image-2,
+	.media-coverage-image-3,
+	.media-coverage-image-4 {
+		height: 100%;
+		background-size: cover;
+		background-position: center center;
+		background-repeat: no-repeat;
+	}
+	.media-coverage-image {
+		background-image: url("assets/5a70ad707b7e5d2feb24b0c152a0c2331e38c78f78948c288ab6b034d030d6f8.png");
+	}
+	.media-coverage-image-2 {
+		background-image: url("assets/d0d3e85079036e3fcbb617e48e4ddb67f72299e0e0d0b7fad1e20c4cb934d704.png");
+	}
+	.media-coverage-image-3 {
+		background-image: url("assets/2a39a9adf1b8fa28a274dfc01f3136a24ef016707d512c08f6fa023c08b9f501.png");
+	}
+	.media-coverage-image-4 {
+		background-image: url("assets/2570f3e40e9ff9ad1a097f9e57713d1f63931d5f1137faba711d16a3629e5158.png");
+	}
+	.media-coverage-text {
+		font-family: "fredericka the great", fantasy;
+		font-size: 26px;
+		line-height: 36.4px;
+		text-align: center;
+		margin-bottom: 28px;
+		position: relative;
+		left: 59px;
+		width: 452px;
+	}
+	.media-coverage-link-2 {
+		color: rgb(255, 255, 255);
+		text-decoration-line: underline;
+	}
+}

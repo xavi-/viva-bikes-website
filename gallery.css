@@ -1,0 +1,197 @@
+@layer theme {
+	:root { --h1-size: 40px; }
+}
+
+@layer page {
+	.page-group {
+		min-height: 100vh;
+		display: flex;
+		flex-direction: column;
+	}
+	.page-group-2 {
+		position: relative;
+		flex: 1;
+		display: flex;
+		flex-direction: column;
+	}
+	.page-group-2 > main {
+		flex: 1;
+	}
+	.gallery-section {
+		width: 920px;
+		margin: 44px auto 64px;
+		position: relative;
+	}
+	.gallery-header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 16px;
+		margin-bottom: 24px;
+	}
+	.gallery-heading {
+		font-family: anton, sans-serif;
+		font-size: 40px;
+		font-weight: 400;
+		color: rgb(244, 88, 48);
+		margin: 0;
+	}
+	.gallery-filters {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 8px;
+	}
+	.filter-btn {
+		background-color: rgb(0, 85, 81);
+		color: rgb(255, 255, 255);
+		border: 2px solid transparent;
+		border-radius: 999px;
+		padding: 6px 16px;
+		font-family: anton, sans-serif;
+		font-size: 16px;
+		cursor: pointer;
+	}
+	.filter-btn.is-active,
+	.filter-btn:hover {
+		background-color: rgb(244, 88, 48);
+		border-color: rgb(255, 255, 255);
+	}
+	.gallery-grid {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 16px;
+	}
+	.gallery-item {
+		position: relative;
+		background-color: rgb(0, 85, 81);
+		border-radius: 4px;
+		overflow: hidden;
+		aspect-ratio: 1 / 1;
+		display: block;
+		width: 100%;
+		padding: 0;
+		border: 3px solid rgb(255, 255, 255);
+		box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+		cursor: pointer;
+	}
+	.gallery-item img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
+		transition: transform 0.2s ease;
+	}
+	.gallery-item:hover img {
+		transform: scale(1.04);
+	}
+	.gallery-badge {
+		position: absolute;
+		bottom: 8px;
+		left: 8px;
+		background-color: rgba(0, 85, 81, 0.85);
+		color: rgb(255, 255, 255);
+		font-family: "open sans", Arial, sans-serif;
+		font-size: 12px;
+		font-weight: 700;
+		padding: 3px 8px;
+		border-radius: 999px;
+	}
+	.gallery-caption {
+		margin-top: 24px;
+		font-family: "open sans", Arial, sans-serif;
+		font-size: 15px;
+		color: rgb(255, 255, 255);
+	}
+	.gallery-caption a {
+		color: rgb(255, 255, 255);
+		font-weight: 700;
+		text-decoration: underline;
+	}
+	.lightbox {
+		border: 0;
+		border-radius: 8px;
+		padding: 0;
+		max-width: min(90vw, 760px);
+		width: 100%;
+		background: rgb(0, 85, 81);
+		color: rgb(255, 255, 255);
+		box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+		margin: auto;
+	}
+	.lightbox::backdrop {
+		background: rgba(0, 0, 0, 0.78);
+	}
+	.lightbox-media {
+		position: relative;
+		background: #111;
+	}
+	.lightbox-media img {
+		width: 100%;
+		max-height: 70vh;
+		object-fit: contain;
+		display: block;
+	}
+	.lightbox-nav {
+		position: absolute;
+		top: 50%;
+		transform: translateY(-50%);
+		width: 40px;
+		height: 56px;
+		border: 0;
+		border-radius: 4px;
+		background: rgba(0, 0, 0, 0.55);
+		color: rgb(255, 255, 255);
+		font-size: 30px;
+		line-height: 1;
+		cursor: pointer;
+	}
+	.lightbox-nav:hover {
+		background: rgb(244, 88, 48);
+	}
+	.lightbox-prev { left: 10px; }
+	.lightbox-next { right: 10px; }
+	.lightbox-close {
+		position: absolute;
+		top: 10px;
+		right: 10px;
+		width: 34px;
+		height: 34px;
+		border: 0;
+		border-radius: 999px;
+		background: rgba(0, 0, 0, 0.65);
+		color: rgb(255, 255, 255);
+		font-size: 20px;
+		line-height: 1;
+		cursor: pointer;
+	}
+	.lightbox-close:hover {
+		background: rgb(244, 88, 48);
+	}
+	.lightbox-body {
+		padding: 16px 20px;
+		font-family: "open sans", Arial, sans-serif;
+		font-size: 14px;
+		line-height: 1.5;
+	}
+	.lightbox-meta {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		margin-bottom: 8px;
+	}
+	.lightbox-handle {
+		font-family: anton, sans-serif;
+		font-size: 18px;
+		color: rgb(244, 88, 48);
+	}
+	.lightbox-link {
+		color: rgb(255, 255, 255);
+		font-weight: 700;
+		text-decoration: underline;
+	}
+	.lightbox-alt {
+		margin: 0;
+		color: rgba(255, 255, 255, 0.92);
+	}
+}

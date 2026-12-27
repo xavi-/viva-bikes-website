@@ -1,0 +1,64 @@
+@layer page {
+	.page-section {
+		display: grid;
+		overflow-x: clip;
+	}
+	.how-did-section {
+		position: relative;
+		left: 59px;
+		width: 862px;
+		margin-top: 61px;
+		margin-bottom: 5px;
+		margin-left: calc(50% - 490px);
+	}
+	.how-did-heading {
+		display: block;
+		color: rgb(244, 88, 48);
+		font-family: "fredericka the great", fantasy;
+		font-size: 30px;
+		font-weight: 400;
+		margin: 0;
+	}
+	.how-did-text {
+		color: rgb(255, 255, 255);
+		font-family: "open sans", sans-serif;
+		font-size: 17px;
+		line-height: 1.4em;
+		text-align: justify;
+		margin: 0 0 24px;
+	}
+	.how-did-text-2 {
+		color: rgb(255, 255, 255);
+		font-family: "open sans", sans-serif;
+		font-size: 17px;
+		line-height: 1.4em;
+		margin: 0 0 24px;
+	}
+	.how-did-link {
+		text-decoration-line: underline;
+		color: rgb(244, 88, 48);
+	}
+	.how-did-heading-2 {
+		color: rgb(244, 88, 48);
+		font-family: "fredericka the great", fantasy;
+		font-size: 30px;
+		font-weight: 400;
+		text-align: center;
+		margin: 0;
+	}
+	.page-section-2 {
+		position: relative;
+		width: 600px;
+		left: 189px;
+		height: 337px;
+		margin-top: 5px;
+		margin-bottom: 38px;
+		margin-left: calc(50% - 490px);
+	}
+	.section-image {
+		display: block;
+		width: 590px;
+		height: 327px;
+		object-fit: cover;
+	}
+}
