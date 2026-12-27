@@ -68,42 +68,23 @@
 		margin: 0;
 		padding: 0;
 	}
-	.nav-item,
-	.nav-item-2,
-	.nav-item-3,
-	.nav-item-4,
-	.nav-item-5 {
+	.nav-item {
 		display: inline-block;
+		width: 128px;
 		height: 25px;
 		font-family: anton, sans-serif;
 		font-size: 20px;
 		line-height: 28px;
-		cursor: pointer;
 	}
-	.nav-item,
-	.nav-item-2 { width: 128px; }
-	.nav-item-3 { width: 131px; }
-	.nav-item-4 { width: 137px; }
-	.nav-item-5 { width: 127px; }
+	.nav-item:nth-child(3) { width: 131px; }
+	.nav-item:nth-child(4) { width: 137px; }
+	.nav-item:nth-child(5) { width: 127px; }
 	.nav-link {
 		display: block;
 		height: 100%;
-		padding-left: 5px;
-		text-decoration: none;
-	}
-	.nav-link:hover {
-		text-decoration: none;
-	}
-	.nav-text,
-	.nav-text-2,
-	.nav-text-3,
-	.nav-text-4,
-	.nav-text-5 {
+		padding-left: 15px;
 		color: rgb(244, 88, 48);
-		transition: color 0.4s;
-		cursor: pointer;
-		padding-left: 10px;
-		margin: 0;
+		text-decoration: none;
 	}
 	.footer-group {
 		position: relative;

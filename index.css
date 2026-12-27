@@ -1,836 +1,720 @@
 @layer theme {
 	:root { --h1-size: 34px; --h2-size: 116px; }
 }
+
 @layer page {
-.page-section {
-	display: grid;
-	overflow-x: clip;
-}
-.bikes-section {
-	display: grid;
-	margin-top: -2px;
-}
-.bikes-image {
-	position: relative;
-	left: 55px;
-	grid-row-end: 3;
-	grid-column-end: 2;
-	width: 478px;
-	height: 206px;
-	margin-bottom: -27px;
-	margin-left: calc(50% - 490px);
-	background-image: url("assets/6a0203d65019d4430a5c570da66a201762a223c4fdc90c8cab1beb931e170a73.avif");
-	background-size: cover;
-	background-position: center center;
-	background-repeat: no-repeat;
-}
-.bikes-group {
-	position: relative;
-	left: 63px;
-	grid-row: 5 / 8;
-	grid-column-end: 2;
-	width: 470px;
-	margin-left: calc(50% - 490px);
-}
-.bikes-text {
-	color: rgb(255, 255, 255);
-	font-family: "open sans", sans-serif;
-	font-size: 14px;
-	line-height: 1.4em;
-	text-align: justify;
-	margin-bottom: 0px;
-}
-.bikes-accent {
-	font-size: 17px;
-}
-.bikes-text-2 {
-	color: rgb(255, 255, 255);
-	font-family: "open sans", sans-serif;
-	font-size: 14px;
-	line-height: 1.4em;
-	margin-bottom: 0px;
-}
-.bikes-text-3 {
-	color: rgb(255, 255, 255);
-	font-family: "open sans", sans-serif;
-	font-size: 17px;
-	line-height: 1.4em;
-	text-align: justify;
-	margin-bottom: 0px;
-}
-.bikes-text-4 {
-	color: rgb(255, 255, 255);
-	font-family: "open sans", sans-serif;
-	font-size: 17px;
-	line-height: 1.4em;
-	margin-bottom: 0px;
-}
-.bikes-link {
-	font-size: 17px;
-	text-decoration-line: underline;
-	color: rgb(244, 88, 48);
-}
-.bikes-link-2 {
-	text-decoration-line: underline;
-	color: rgb(244, 88, 48);
-}
-.bikes-text-5 {
-	display: inline;
-	color: rgb(244, 88, 48);
-	font-family: "open sans", sans-serif;
-	font-size: 17px;
-	line-height: 1.4em;
-	text-decoration-line: underline;
-}
-.bikes-link-3 {
-	color: rgb(255, 255, 255);
-}
-.bikes-text-6 {
-	color: rgb(255, 255, 255);
-	font-family: "open sans", sans-serif;
-	font-size: 17px;
-}
-.bikes-image-2 {
-	position: relative;
-	left: 715px;
-	grid-row: 1 / 4;
-	grid-column-end: 2;
-	height: 201px;
-	margin-top: 2px;
-	margin-left: calc(50% - 490px);
-	object-fit: cover;
-}
-.bikes-group-2 {
-	position: relative;
-	left: 700px;
-	grid-row-end: 2;
-	grid-column-end: 2;
-	width: 150px;
-	margin-bottom: -6px;
-	margin-left: calc(50% - 490px);
-}
-.bikes-heading {
-	color: rgb(255, 255, 255);
-	font-weight: 400;
-	line-height: normal;
-	text-align: center;
-	margin-bottom: 0px;
-}
-.bikes-heading-2 {
-	color: rgb(244, 88, 48);
-	font-weight: 400;
-	line-height: 0.6em;
-	text-align: center;
-	margin-bottom: 0px;
-}
-.bikes-heading-3 {
-	min-height: 157px;
-	color: rgb(255, 255, 255);
-	font-family: "fredericka the great", fantasy;
-	font-size: 46px;
-	font-weight: 400;
-	line-height: normal;
-	margin-bottom: -60px;
-	margin-left: calc(50% - 490px);
-	position: relative;
-	left: 615px;
-}
-.shared-accent {
-	color: rgb(244, 88, 48);
-}
-.bikes-group-3 {
-	background-color: rgb(51, 51, 51);
-	width: 264px;
-	border-width: 9px;
-	border-style: solid;
-	border-color: rgb(51, 51, 51);
-	position: relative;
-	left: 643px;
-	grid-row-end: 6;
-	grid-column-end: 2;
-	margin-top: 54px;
-	margin-bottom: 53px;
-	margin-left: calc(50% - 490px);
-}
-.bikes-image-3 {
-	height: 335px;
-	object-fit: cover;
-}
-.bikes-group-4 {
-	background-color: rgb(51, 51, 51);
-	width: 264px;
-	border-width: 9px;
-	border-style: solid;
-	border-color: rgb(51, 51, 51);
-	position: relative;
-	left: 643px;
-	grid-row-end: 7;
-	grid-column-end: 2;
-	margin-bottom: 58px;
-	margin-left: calc(50% - 490px);
-}
-.bikes-image-4 {
-	object-fit: cover;
-}
-.click-to-section {
-	display: grid;
-	min-height: 214px;
-}
-.click-to-shape {
-	position: relative;
-	grid-row-end: 2;
-	grid-column-end: 2;
-	height: 5px;
-	width: 980px;
-	margin-top: 57px;
-	margin-left: calc(50% - 490px);
-	border-top-style: solid;
-	border-top-color: rgb(51, 51, 51);
-}
-.click-to-link {
-	position: relative;
-	left: 147px;
-	grid-row-end: 2;
-	grid-column-end: 2;
-	width: 686px;
-	height: 110px;
-	margin-top: 5px;
-	margin-left: calc(50% - 490px);
-	justify-content: center;
-	background-color: rgb(51, 51, 51);
-	color: rgb(255, 255, 255);
-	border-radius: 10px;
-	box-shadow: rgb(26, 26, 26) 1px 1px 0px 0px, rgb(26, 26, 26) 3px 3px 0px 0px, rgb(26, 26, 26) 5px 5px 0px 0px, rgb(26, 26, 26) 7px 7px 0px 0px, rgb(26, 26, 26) 9px 9px 0px 0px;
-	transition: 0.12s;
-	cursor: pointer;
-	border-width: 6px;
-	border-style: solid;
-	border-color: rgb(51, 51, 51);
-	font-family: "fredericka the great", fantasy;
-	font-size: 50px;
-	line-height: 70px;
-}
-.click-to-link:hover {
-	background-color: rgb(244, 88, 48);
-	box-shadow: rgb(26, 26, 26) 0px 0px;
-}
-.about-section {
-	display: grid;
-}
-.about-section-2 {
-	position: relative;
-	background-color: rgb(255, 255, 255);
-}
-.about-group {
-	display: grid;
-	margin-top: -66px;
-}
-.about-image {
-	position: relative;
-	left: -3px;
-	width: 990px;
-	height: 110px;
-	margin-bottom: 1px;
-	margin-left: calc(50% - 490px);
-	background-image: url("assets/8756f6e59e19f88aa06cd7455b8f3e93a2ec6d49095e32933f68a4f139d25fb5.png");
-	background-size: cover;
-	background-position: center center;
-	background-repeat: no-repeat;
-}
-.about-heading {
-	color: rgb(244, 88, 48);
-	font-family: "fredericka the great", fantasy;
-	font-size: 50px;
-	font-weight: 400;
-	margin-bottom: -7px;
-	margin-left: calc(50% - 490px);
-	position: relative;
-	left: 81px;
-	grid-row-end: 3;
-	grid-column-end: 2;
-}
-.about-group-2 {
-	position: relative;
-	left: 81px;
-	grid-row-end: 4;
-	grid-column-end: 2;
-	width: 220px;
-	margin-bottom: 55px;
-	margin-left: calc(50% - 490px);
-}
-.about-text {
-	color: rgb(0, 183, 177);
-	font-family: arial, "ｍｓ ｐゴシック", "ms pgothic", 돋움, dotum, helvetica, sans-serif;
-	font-size: 13px;
-	line-height: 1.4em;
-	text-align: justify;
-	margin-bottom: 0px;
-}
-.about-text-2 {
-	font-size: 13px;
-	line-height: 1.4em;
-	margin-bottom: 0px;
-}
-.about-group-3 {
-	position: relative;
-	left: 358px;
-	align-self: start;
-	grid-row: 2 / 5;
-	grid-column-end: 2;
-	width: 525px;
-	margin-top: 19px;
-	margin-left: calc(50% - 490px);
-}
-.about-shape {
-	position: absolute;
-	inset: 0px;
-	background-color: rgb(51, 51, 51);
-	border-radius: 6px;
-}
-.about-group-4 {
-	position: relative;
-	left: 10px;
-	width: 505px;
-	height: 305px;
-	margin-top: 11px;
-	margin-bottom: 14px;
-	overflow: hidden;
-}
-.carousel-slide {
-	position: absolute;
-	inset: 0;
-}
-.about-image-3 {
-	width: 505px;
-	height: 305px;
-	object-fit: cover;
-	display: block;
-}
-.carousel-arrow {
-	position: absolute;
-	top: 50%;
-	transform: translateY(-50%);
-	z-index: 2;
-	width: 36px;
-	height: 54px;
-	border: 0;
-	border-radius: 4px;
-	background: rgba(0, 0, 0, 0.45);
-	color: rgb(255, 255, 255);
-	font-size: 28px;
-	line-height: 1;
-	cursor: pointer;
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	transition: background-color 0.2s ease;
-}
-.carousel-arrow:hover {
-	background: rgba(0, 0, 0, 0.75);
-}
-.carousel-prev {
-	left: 8px;
-}
-.carousel-next {
-	right: 8px;
-}
-.about-heading-2 {
-	color: rgb(0, 183, 177);
-	font-family: "fredericka the great", fantasy;
-	font-size: 30px;
-	font-weight: 400;
-	margin-left: calc(50% - 490px);
-	position: relative;
-	left: 81px;
-	grid-row-end: 6;
-	grid-column-end: 2;
-}
-.about-link {
-	width: 60px;
-	position: relative;
-	left: 237px;
-	grid-row-end: 6;
-	grid-column-end: 2;
-	margin-top: 3px;
-	margin-bottom: 66px;
-	margin-left: calc(50% - 490px);
-}
-.about-image-4 {
-	height: 36px;
-	object-fit: cover;
-}
-.about-shape-2 {
-	position: relative;
-	left: 1px;
-	height: 5px;
-	width: 980px;
-	margin-bottom: 2px;
-	margin-left: calc(50% - 490px);
-	border-top: 2px dashed rgb(0, 183, 177);
-}
-.about-heading-3 {
-	font-family: "fredericka the great", fantasy;
-	font-size: 50px;
-	font-weight: 400;
-	margin-top: 11px;
-	margin-bottom: 28px;
-	margin-left: calc(50% - 490px);
-	position: relative;
-	left: 66px;
-	grid-row-start: 7;
-	grid-column-end: 2;
-}
-.about-link-2 {
-	color: rgb(0, 183, 177);
-}
-.about-group-6 {
-	position: relative;
-	left: 365px;
-	grid-row: 7 / 10;
-	grid-column-end: 2;
-	width: 510px;
-	margin-bottom: 70px;
-	margin-left: calc(50% - 490px);
-}
-.about-group-7 {
-	margin-bottom: calc(-15px);
-}
-.about-group-8 {
-	position: relative;
-	width: calc(33.3333% - 10px);
-	margin-right: 15px;
-}
-.about-link-3 {
-	position: absolute;
-	right: 0px;
-	left: 0px;
-	justify-items: center;
-}
-.about-image-5 {
-	width: 102px;
-	object-fit: cover;
-}
-.about-link-4 {
-	position: relative;
-	width: calc(33.3333% - 10px);
-	margin-right: 15px;
-	margin-bottom: 15px;
-}
-.about-image-6 {
-	width: 159.984px;
-	height: 84px;
-	object-fit: cover;
-	position: absolute;
-	bottom: 9px;
-}
-.about-link-5 {
-	position: relative;
-	height: 102px;
-	width: calc(33.3333% - 10px);
-	margin-bottom: 15px;
-}
-.about-image-7 {
-	width: 159.984px;
-	height: 27px;
-	object-fit: cover;
-	position: absolute;
-	bottom: 37.5px;
-}
-.about-shape-3 {
-	height: 25px;
-}
-.about-shape-4 {
-	position: relative;
-	left: 2px;
-	grid-row-end: 9;
-	grid-column-end: 2;
-	height: 5px;
-	width: 979px;
-	margin-left: calc(50% - 490px);
-	border-top: 2px dashed rgb(0, 183, 177);
-}
-.contact-section {
-	position: relative;
-	margin-bottom: 70px;
-	background-color: rgb(244, 88, 48);
-}
-.contact-group {
-	display: grid;
-	margin-top: -42px;
-}
-.contact-image {
-	position: relative;
-	left: -7px;
-	width: 990px;
-	height: 77px;
-	margin-bottom: -30px;
-	margin-left: calc(50% - 490px);
-	background-image: url("assets/42cfa4a17645574e710696bce7b56fc8e58f8414877603a3ac00854253ffe52d.png");
-	background-size: cover;
-	background-position: center center;
-	background-repeat: no-repeat;
-}
-.contact-group-2 {
-	position: relative;
-	left: 79px;
-	grid-row-end: 4;
-	grid-column-end: 2;
-	min-height: 259px;
-	width: 260px;
-	margin-bottom: 12px;
-	margin-left: calc(50% - 490px);
-}
-.contact-text {
-	color: rgb(255, 255, 255);
-	font-family: arial, "ｍｓ ｐゴシック", "ms pgothic", 돋움, dotum, helvetica, sans-serif;
-	font-size: 18px;
-	line-height: 1.4em;
-}
-.contact-text-2 {
-	margin-bottom: 0px;
-}
-.contact-form {
-	position: relative;
-	align-self: start;
-	grid-row: 2 / 5;
-	grid-column-end: 2;
-	width: 534px;
-	left: 403px;
-	margin-left: calc(50% - 490px);
-}
-.contact-heading {
-	color: rgb(51, 51, 51);
-	font-family: "fredericka the great", fantasy;
-	font-size: 50px;
-	font-weight: 400;
-	line-height: normal;
-	margin-top: 4px;
-	margin-bottom: 3px;
-	position: relative;
-	left: 13px;
-}
-.contact-field {
-	height: 30px;
-	background-color: rgb(51, 51, 51);
-	color: rgb(255, 255, 255);
-	font-family: "open sans", sans-serif;
-	font-size: 14px;
-	line-height: 19.6px;
-	text-align: left;
-	border-radius: 0px;
-	cursor: text;
-	width: 510px;
-	padding: 3px 3px 3px 12px;
-	border-width: 1px;
-	border-color: rgba(154, 231, 228, 0.55);
-	position: relative;
-	left: 13px;
-	margin-bottom: 5px;
-}
-.contact-field::placeholder {
-	color: rgb(219, 219, 219);
-	opacity: 1;
-}
-.contact-field:hover {
-	background-color: rgb(93, 90, 90);
-}
-.contact-field-2 {
-	position: relative;
-	left: 12px;
-	width: 510px;
-	margin-bottom: 11px;
-	display: block;
-	background-color: rgb(51, 51, 51);
-	color: rgb(255, 255, 255);
-	font-family: "open sans", sans-serif;
-	font-size: 14px;
-	line-height: 19.6px;
-	text-align: left;
-	border-radius: 0px;
-	cursor: text;
-	height: 84px;
-	padding: 0.75em 10px 3px 16px;
-	border-width: 1px;
-	border-color: rgba(154, 231, 228, 0.55);
-	resize: none;
-}
-.contact-field-2::placeholder {
-	color: rgb(219, 219, 219);
-	opacity: 1;
-}
-.contact-field-2:hover {
-	background-color: rgb(93, 90, 90);
-}
-.contact-status {
-	position: absolute;
-	left: 13px;
-	bottom: 2px;
-	width: 360px;
-	margin: 0;
-	color: rgb(51, 51, 51);
-	font: 13px/30px "open sans", sans-serif;
-}
-.contact-button {
-	position: relative;
-	left: 381px;
-	height: 30px;
-	width: 142px;
-	margin-bottom: 2px;
-	background-color: rgb(255, 255, 255);
-	font-weight: 400;
-	border-radius: 0px;
-	transition: border-color 0.4s, background-color 0.4s;
-	cursor: pointer;
-	padding: 0px;
-	border-style: none;
-	border-color: currentcolor;
-}
-.contact-button::before {
-	content: "";
-	max-width: 0px;
-	color: rgb(0, 0, 0);
-	font-family: Arial;
-	font-size: 13.3333px;
-	font-weight: 400;
-	line-height: normal;
-}
-.contact-button::after {
-	content: "";
-	max-width: 0px;
-	color: rgb(0, 0, 0);
-	font-family: Arial;
-	font-size: 13.3333px;
-	font-weight: 400;
-	line-height: normal;
-}
-.contact-button:hover {
-	background-color: rgb(255, 255, 255);
-	border: 0px;
-}
-.contact-accent {
-	color: rgb(51, 51, 51);
-	font-family: arial, "ｍｓ ｐゴシック", "ms pgothic", 돋움, dotum, helvetica, sans-serif;
-	font-size: 13px;
-	line-height: 18.2px;
-	transition: color 0.4s;
-	cursor: pointer;
-}
-.contact-button:hover .contact-accent {
-	color: rgb(0, 183, 177);
-}
-.contact-image-2 {
-	height: 119px;
-	width: 186px;
-	background-image: url("assets/d2ea5bb13e262a3c63902e6549e36bfc97bd746e2d88f4957b6fb575eaf0252d.png");
-	background-size: cover;
-	background-position: center center;
-	background-repeat: no-repeat;
-	position: relative;
-	left: 111px;
-	grid-row-end: 3;
-	grid-column-end: 2;
-	margin-bottom: 11px;
-	margin-left: calc(50% - 490px);
-}
-.thankyou-section {
-	display: grid;
-	background-color: rgb(0, 183, 177);
-}
-.thankyou-group {
-	display: grid;
-	margin-top: -10px;
-}
-.thankyou-image {
-	position: relative;
-	left: 23px;
-	grid-row-end: 2;
-	grid-column-end: 2;
-	width: 280px;
-	margin-bottom: 52px;
-	margin-left: calc(50% - 490px);
-	background-image: url("assets/46886ef5f12e400bba557df3ddbe8f50520ce37dc3d42958a309afafccdcf979.png");
-	background-size: contain;
-	background-position: center center;
-	background-repeat: no-repeat;
-}
-.thankyou-heading {
-	color: rgb(255, 255, 255);
-	font-family: "fredericka the great", fantasy;
-	font-weight: 400;
-	line-height: normal;
-	margin-top: 85px;
-	margin-left: calc(50% - 490px);
-	position: relative;
-	left: 244px;
-	grid-row-end: 2;
-	grid-column-end: 2;
-}
-.thankyou-image-2 {
-	position: relative;
-	left: 772px;
-	grid-row-end: 2;
-	grid-column-end: 2;
-	width: 155px;
-	height: 108px;
-	margin-top: 116px;
-	margin-bottom: 54px;
-	margin-left: calc(50% - 490px);
-	background-image: url("assets/1f452d3d0f0700bc0df191bf9f612aff50e91b4bf1f931dd244848e942ad4d9f.png");
-	background-size: cover;
-	background-position: center center;
-	background-repeat: no-repeat;
-}
-.thankyou-heading-2 {
-	color: rgb(51, 51, 51);
-	font-family: "fredericka the great", fantasy;
-	font-size: 30px;
-	font-weight: 400;
-	margin-top: 5px;
-	margin-left: calc(50% - 490px);
-	position: relative;
-	left: 244px;
-	grid-row-end: 3;
-	grid-column-end: 2;
-}
-.thankyou-link {
-	position: relative;
-	left: 355px;
-	grid-row-end: 3;
-	grid-column-end: 2;
-	width: 136px;
-	height: 48px;
-	margin-top: 2px;
-	margin-left: calc(50% - 490px);
-	justify-content: center;
-	color: rgb(51, 51, 51);
-	cursor: pointer;
-	font-family: "fredericka the great", fantasy;
-	font-size: 30px;
-	transition: color 0.4s;
-}
-.thankyou-link::before {
-	content: "";
-	max-width: 0px;
-	color: rgb(0, 0, 238);
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: 10px;
-	font-weight: 400;
-	line-height: normal;
-}
-.thankyou-link::after {
-	content: "";
-	max-width: 0px;
-	color: rgb(0, 0, 238);
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: 10px;
-	font-weight: 400;
-	line-height: normal;
-}
-.thankyou-link:hover {
-	color: rgb(114, 114, 114);
-}
-.thankyou-image-3 {
-	position: relative;
-	left: 491px;
-	grid-row-end: 3;
-	grid-column-end: 2;
-	width: 20px;
-	height: 49px;
-	margin-left: calc(50% - 490px);
-	background-image: url("assets/60ae56082c7546da81d396755ae8ca345177cf5658b60800fbce4bba26d794d6.png");
-	background-size: cover;
-	background-position: center center;
-	background-repeat: no-repeat;
-}
-.thankyou-group-2 {
-	position: relative;
-	left: 521px;
-	grid-row-end: 3;
-	grid-column-end: 2;
-	height: 48px;
-	margin-top: 2px;
-	margin-left: calc(50% - 490px);
-}
-.thankyou-link-2 {
-	position: absolute;
-	top: 0px;
-	bottom: 0px;
-	color: rgb(51, 51, 51);
-	cursor: pointer;
-	font-family: "fredericka the great", fantasy;
-	font-size: 30px;
-	transition: color 0.4s;
-}
-.thankyou-link-2::before {
-	content: "";
-	max-width: 0px;
-	color: rgb(0, 0, 238);
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: 10px;
-	font-weight: 400;
-	line-height: normal;
-}
-.thankyou-link-2::after {
-	content: "";
-	max-width: 0px;
-	color: rgb(0, 0, 238);
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: 10px;
-	font-weight: 400;
-	line-height: normal;
-}
-.thankyou-group-2:hover .thankyou-link-2 {
-	color: rgb(114, 114, 114);
-}
-.thankyou-image-4 {
-	position: relative;
-	left: 664px;
-	grid-row-end: 3;
-	grid-column-end: 2;
-	width: 20px;
-	height: 47px;
-	margin-top: 2px;
-	margin-left: calc(50% - 490px);
-	background-image: url("assets/1bb0e08c4f82138016bee7e0cf9438eff2f6d6585582d8fede0263a3c2738fa3.png");
-	background-size: cover;
-	background-position: center center;
-	background-repeat: no-repeat;
-}
-.thankyou-link-3 {
-	position: relative;
-	left: 684px;
-	grid-row-end: 3;
-	grid-column-end: 2;
-	width: 130px;
-	height: 48px;
-	margin-bottom: 13px;
-	margin-left: calc(50% - 490px);
-	justify-content: center;
-	color: rgb(51, 51, 51);
-	cursor: pointer;
-	font-family: "fredericka the great", fantasy;
-	font-size: 30px;
-	transition: color 0.4s;
-}
-.thankyou-link-3::before {
-	content: "";
-	max-width: 0px;
-	color: rgb(0, 0, 238);
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: 10px;
-	font-weight: 400;
-	line-height: normal;
-}
-.thankyou-link-3::after {
-	content: "";
-	max-width: 0px;
-	color: rgb(0, 0, 238);
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: 10px;
-	font-weight: 400;
-	line-height: normal;
-}
-.thankyou-link-3:hover {
-	color: rgb(114, 114, 114);
-}
+	.page-section {
+		display: grid;
+		overflow-x: clip;
+	}
+	.bikes-section {
+		display: grid;
+		margin-top: -2px;
+	}
+	.bikes-image {
+		position: relative;
+		left: 55px;
+		grid-row-end: 3;
+		grid-column-end: 2;
+		width: 478px;
+		height: 206px;
+		margin-bottom: -27px;
+		margin-left: calc(50% - 490px);
+		background-image: url("assets/6a0203d65019d4430a5c570da66a201762a223c4fdc90c8cab1beb931e170a73.avif");
+		background-position: center;
+		background-size: cover;
+	}
+	.bikes-group {
+		position: relative;
+		left: 63px;
+		grid-row: 5 / 8;
+		grid-column-end: 2;
+		width: 470px;
+		margin-left: calc(50% - 490px);
+	}
+	.bikes-text {
+		color: rgb(255, 255, 255);
+		font-family: "open sans", sans-serif;
+		font-size: 17px;
+		line-height: 1.4em;
+		text-align: justify;
+		margin-bottom: 22px;
+	}
+	.bikes-text:nth-child(odd) {
+		line-height: 20.594px;
+	}
+	.bikes-text:nth-child(3) {
+		margin-bottom: 54px;
+	}
+	.bikes-news {
+		color: rgb(255, 255, 255);
+		font-family: "open sans", sans-serif;
+		font-size: 17px;
+		line-height: 1.4em;
+		margin-bottom: 0px;
+	}
+	.bikes-news:nth-child(5) {
+		margin-bottom: 22px;
+	}
+	.bikes-news:last-child {
+		line-height: inherit;
+		margin-bottom: revert-layer;
+	}
+	.bikes-link {
+		text-decoration-line: underline;
+		color: rgb(244, 88, 48);
+	}
+	.bikes-link-3 {
+		color: rgb(255, 255, 255);
+	}
+	.bikes-image-2 {
+		position: relative;
+		left: 715px;
+		grid-row: 1 / 4;
+		grid-column-end: 2;
+		height: 201px;
+		margin-top: 2px;
+		margin-left: calc(50% - 490px);
+		object-fit: cover;
+	}
+	.bikes-group-2 {
+		position: relative;
+		left: 700px;
+		grid-row-end: 2;
+		grid-column-end: 2;
+		width: 150px;
+		margin-bottom: -6px;
+		margin-left: calc(50% - 490px);
+	}
+	.bikes-heading {
+		color: rgb(255, 255, 255);
+		font-weight: 400;
+		line-height: normal;
+		text-align: center;
+		margin-bottom: 0px;
+	}
+	.bikes-heading-2 {
+		color: rgb(244, 88, 48);
+		font-weight: 400;
+		line-height: 0.6em;
+		text-align: center;
+		margin-bottom: 0px;
+	}
+	.bikes-heading-3 {
+		min-height: 157px;
+		color: rgb(255, 255, 255);
+		font-family: "fredericka the great", fantasy;
+		font-size: 46px;
+		font-weight: 400;
+		line-height: normal;
+		margin-bottom: -60px;
+		margin-left: calc(50% - 490px);
+		position: relative;
+		left: 615px;
+	}
+	.shared-accent {
+		color: rgb(244, 88, 48);
+	}
+	.bikes-group-3 {
+		background-color: rgb(51, 51, 51);
+		width: 264px;
+		border-width: 9px;
+		border-style: solid;
+		border-color: rgb(51, 51, 51);
+		position: relative;
+		left: 643px;
+		grid-row-end: 6;
+		grid-column-end: 2;
+		margin-top: 54px;
+		margin-bottom: 53px;
+		margin-left: calc(50% - 490px);
+	}
+	.bikes-image-3 {
+		height: 335px;
+		object-fit: cover;
+	}
+	.bikes-group-4 {
+		background-color: rgb(51, 51, 51);
+		width: 264px;
+		border-width: 9px;
+		border-style: solid;
+		border-color: rgb(51, 51, 51);
+		position: relative;
+		left: 643px;
+		grid-row-end: 7;
+		grid-column-end: 2;
+		margin-bottom: 58px;
+		margin-left: calc(50% - 490px);
+	}
+	.bikes-image-4 {
+		object-fit: cover;
+	}
+	.click-to-section {
+		display: grid;
+		min-height: 214px;
+	}
+	.click-to-shape {
+		position: relative;
+		grid-row-end: 2;
+		grid-column-end: 2;
+		height: 5px;
+		width: 980px;
+		margin-top: 57px;
+		margin-left: calc(50% - 490px);
+		border-top-style: solid;
+		border-top-color: rgb(51, 51, 51);
+	}
+	.click-to-link {
+		position: relative;
+		left: 147px;
+		grid-row-end: 2;
+		grid-column-end: 2;
+		width: 686px;
+		height: 110px;
+		margin-top: 5px;
+		margin-left: calc(50% - 490px);
+		justify-content: center;
+		background-color: rgb(51, 51, 51);
+		color: rgb(255, 255, 255);
+		border-radius: 10px;
+		box-shadow: rgb(26, 26, 26) 1px 1px 0px 0px, rgb(26, 26, 26) 3px 3px 0px 0px, rgb(26, 26, 26) 5px 5px 0px 0px, rgb(26, 26, 26) 7px 7px 0px 0px, rgb(26, 26, 26) 9px 9px 0px 0px;
+		transition: 0.12s;
+		cursor: pointer;
+		border-width: 6px;
+		border-style: solid;
+		border-color: rgb(51, 51, 51);
+		font-family: "fredericka the great", fantasy;
+		font-size: 50px;
+		line-height: 70px;
+	}
+	.click-to-link:hover {
+		background-color: rgb(244, 88, 48);
+		box-shadow: rgb(26, 26, 26) 0px 0px;
+	}
+	.about-section {
+		display: grid;
+	}
+	.about-section-2 {
+		position: relative;
+		background-color: rgb(255, 255, 255);
+	}
+	.about-group {
+		display: grid;
+		margin-top: -66px;
+	}
+	.about-image {
+		position: relative;
+		left: -3px;
+		width: 990px;
+		height: 110px;
+		margin-bottom: 1px;
+		margin-left: calc(50% - 490px);
+		background-image: url("assets/8756f6e59e19f88aa06cd7455b8f3e93a2ec6d49095e32933f68a4f139d25fb5.png");
+		background-position: center;
+		background-size: cover;
+	}
+	.about-heading {
+		color: rgb(244, 88, 48);
+		font-family: "fredericka the great", fantasy;
+		font-size: 50px;
+		font-weight: 400;
+		margin-bottom: -7px;
+		margin-left: calc(50% - 490px);
+		position: relative;
+		left: 81px;
+		grid-row-end: 3;
+		grid-column-end: 2;
+	}
+	.about-group-2 {
+		position: relative;
+		left: 81px;
+		grid-row-end: 4;
+		grid-column-end: 2;
+		width: 220px;
+		margin-bottom: 55px;
+		margin-left: calc(50% - 490px);
+	}
+	.about-text {
+		color: rgb(0, 183, 177);
+		font-family: arial, "ｍｓ ｐゴシック", "ms pgothic", 돋움, dotum, helvetica, sans-serif;
+		font-size: 13px;
+		line-height: 1.4em;
+		text-align: justify;
+		margin-bottom: 0px;
+	}
+	.about-text:first-child {
+		margin-bottom: 18px;
+	}
+	.about-group-3 {
+		position: relative;
+		left: 358px;
+		align-self: start;
+		grid-row: 2 / 5;
+		grid-column-end: 2;
+		width: 525px;
+		margin-top: 19px;
+		margin-left: calc(50% - 490px);
+	}
+	.about-shape {
+		position: absolute;
+		inset: 0px;
+		background-color: rgb(51, 51, 51);
+		border-radius: 6px;
+	}
+	.about-group-4 {
+		position: relative;
+		left: 10px;
+		width: 505px;
+		height: 305px;
+		margin-top: 11px;
+		margin-bottom: 14px;
+		overflow: hidden;
+	}
+	.carousel-slide {
+		position: absolute;
+		inset: 0;
+	}
+	.about-image-3 {
+		width: 505px;
+		height: 305px;
+		object-fit: cover;
+		display: block;
+	}
+	.carousel-arrow {
+		position: absolute;
+		top: 50%;
+		transform: translateY(-50%);
+		z-index: 2;
+		width: 36px;
+		height: 54px;
+		border: 0;
+		border-radius: 4px;
+		background: rgba(0, 0, 0, 0.45);
+		color: rgb(255, 255, 255);
+		font-size: 28px;
+		line-height: 1;
+		cursor: pointer;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		transition: background-color 0.2s ease;
+	}
+	.carousel-arrow:hover {
+		background: rgba(0, 0, 0, 0.75);
+	}
+	.carousel-prev {
+		left: 8px;
+	}
+	.carousel-next {
+		right: 8px;
+	}
+	.about-heading-2 {
+		color: rgb(0, 183, 177);
+		font-family: "fredericka the great", fantasy;
+		font-size: 30px;
+		font-weight: 400;
+		margin-left: calc(50% - 490px);
+		position: relative;
+		left: 81px;
+		grid-row-end: 6;
+		grid-column-end: 2;
+	}
+	.about-link {
+		width: 60px;
+		position: relative;
+		left: 237px;
+		grid-row-end: 6;
+		grid-column-end: 2;
+		margin-top: 3px;
+		margin-bottom: 66px;
+		margin-left: calc(50% - 490px);
+	}
+	.about-image-4 {
+		height: 36px;
+		object-fit: cover;
+	}
+	.about-shape-2 {
+		position: relative;
+		left: 1px;
+		height: 5px;
+		width: 980px;
+		margin-bottom: 2px;
+		margin-left: calc(50% - 490px);
+		border-top: 2px dashed rgb(0, 183, 177);
+	}
+	.about-heading-3 {
+		color: rgb(0, 183, 177);
+		font-family: "fredericka the great", fantasy;
+		font-size: 50px;
+		font-weight: 400;
+		margin-top: 11px;
+		margin-bottom: 28px;
+		margin-left: calc(50% - 490px);
+		position: relative;
+		left: 66px;
+		grid-row-start: 7;
+		grid-column-end: 2;
+	}
+	.about-group-6 {
+		position: relative;
+		left: 365px;
+		grid-row: 7 / 10;
+		grid-column-end: 2;
+		width: 510px;
+		margin-bottom: 70px;
+		margin-left: calc(50% - 490px);
+	}
+	.about-group-7 {
+		margin-bottom: calc(-15px);
+	}
+	.about-group-8 {
+		position: relative;
+		width: calc(33.3333% - 10px);
+		margin-right: 15px;
+	}
+	.about-link-3 {
+		position: absolute;
+		right: 0px;
+		left: 0px;
+		justify-items: center;
+	}
+	.about-image-5 {
+		width: 102px;
+		object-fit: cover;
+	}
+	.about-link-4 {
+		position: relative;
+		width: calc(33.3333% - 10px);
+		margin-right: 15px;
+		margin-bottom: 15px;
+	}
+	.about-image-6 {
+		width: 159.984px;
+		height: 84px;
+		object-fit: cover;
+		position: absolute;
+		bottom: 9px;
+	}
+	.about-link-5 {
+		position: relative;
+		height: 102px;
+		width: calc(33.3333% - 10px);
+		margin-bottom: 15px;
+	}
+	.about-image-7 {
+		width: 159.984px;
+		height: 27px;
+		object-fit: cover;
+		position: absolute;
+		bottom: 37.5px;
+	}
+	.about-shape-3 {
+		height: 25px;
+	}
+	.about-shape-4 {
+		position: relative;
+		left: 2px;
+		grid-row-end: 9;
+		grid-column-end: 2;
+		height: 5px;
+		width: 979px;
+		margin-left: calc(50% - 490px);
+		border-top: 2px dashed rgb(0, 183, 177);
+	}
+	.contact-section {
+		position: relative;
+		margin-bottom: 70px;
+		background-color: rgb(244, 88, 48);
+	}
+	.contact-group {
+		display: grid;
+		margin-top: -42px;
+	}
+	.contact-image {
+		position: relative;
+		left: -7px;
+		width: 990px;
+		height: 77px;
+		margin-bottom: -30px;
+		margin-left: calc(50% - 490px);
+		background-image: url("assets/42cfa4a17645574e710696bce7b56fc8e58f8414877603a3ac00854253ffe52d.png");
+		background-position: center;
+		background-size: cover;
+	}
+	.contact-group-2 {
+		position: relative;
+		left: 79px;
+		grid-row-end: 4;
+		grid-column-end: 2;
+		min-height: 259px;
+		width: 260px;
+		margin-bottom: 12px;
+		margin-left: calc(50% - 490px);
+	}
+	.contact-text {
+		color: rgb(255, 255, 255);
+		font-family: arial, "ｍｓ ｐゴシック", "ms pgothic", 돋움, dotum, helvetica, sans-serif;
+		font-size: 18px;
+		line-height: 1.4em;
+	}
+	.contact-form {
+		position: relative;
+		align-self: start;
+		grid-row: 2 / 5;
+		grid-column-end: 2;
+		width: 534px;
+		left: 403px;
+		margin-left: calc(50% - 490px);
+	}
+	.contact-heading {
+		color: rgb(51, 51, 51);
+		font-family: "fredericka the great", fantasy;
+		font-size: 50px;
+		font-weight: 400;
+		line-height: normal;
+		margin-top: 4px;
+		margin-bottom: 3px;
+		position: relative;
+		left: 13px;
+	}
+	.contact-field {
+		height: 30px;
+		background-color: rgb(51, 51, 51);
+		color: rgb(255, 255, 255);
+		font-family: "open sans", sans-serif;
+		font-size: 14px;
+		line-height: 19.6px;
+		text-align: left;
+		border-radius: 0px;
+		cursor: text;
+		width: 510px;
+		padding: 3px 3px 3px 12px;
+		border-width: 1px;
+		border-color: rgba(154, 231, 228, 0.55);
+		position: relative;
+		left: 13px;
+		margin-bottom: 5px;
+	}
+	.contact-field::placeholder {
+		color: rgb(219, 219, 219);
+		opacity: 1;
+	}
+	.contact-field:hover {
+		background-color: rgb(93, 90, 90);
+	}
+	.contact-field-2 {
+		position: relative;
+		left: 12px;
+		width: 510px;
+		margin-bottom: 11px;
+		display: block;
+		background-color: rgb(51, 51, 51);
+		color: rgb(255, 255, 255);
+		font-family: "open sans", sans-serif;
+		font-size: 14px;
+		line-height: 19.6px;
+		text-align: left;
+		border-radius: 0px;
+		cursor: text;
+		height: 84px;
+		padding: 0.75em 10px 3px 16px;
+		border-width: 1px;
+		border-color: rgba(154, 231, 228, 0.55);
+		resize: none;
+	}
+	.contact-field-2::placeholder {
+		color: rgb(219, 219, 219);
+		opacity: 1;
+	}
+	.contact-field-2:hover {
+		background-color: rgb(93, 90, 90);
+	}
+	.contact-status {
+		position: absolute;
+		left: 13px;
+		bottom: 2px;
+		width: 360px;
+		margin: 0;
+		color: rgb(51, 51, 51);
+		font: 13px/30px "open sans", sans-serif;
+	}
+	.contact-button {
+		position: relative;
+		left: 381px;
+		height: 30px;
+		width: 142px;
+		margin-bottom: 2px;
+		background-color: rgb(255, 255, 255);
+		font-weight: 400;
+		border-radius: 0px;
+		transition: color 0.4s;
+		cursor: pointer;
+		padding: 0px;
+		border-style: none;
+		color: rgb(51, 51, 51);
+		font-family: arial, "ｍｓ ｐゴシック", "ms pgothic", 돋움, dotum, helvetica, sans-serif;
+		font-size: 13px;
+		line-height: 18.2px;
+	}
+	.contact-button:hover {
+		background-color: rgb(255, 255, 255);
+		color: rgb(0, 183, 177);
+	}
+	.contact-image-2 {
+		height: 119px;
+		width: 186px;
+		background-image: url("assets/d2ea5bb13e262a3c63902e6549e36bfc97bd746e2d88f4957b6fb575eaf0252d.png");
+		background-position: center;
+		background-size: cover;
+		position: relative;
+		left: 111px;
+		grid-row-end: 3;
+		grid-column-end: 2;
+		margin-bottom: 11px;
+		margin-left: calc(50% - 490px);
+	}
+	.thankyou-section {
+		display: grid;
+		background-color: rgb(0, 183, 177);
+	}
+	.thankyou-group {
+		display: grid;
+		margin-top: -10px;
+	}
+	.thankyou-image {
+		position: relative;
+		left: 23px;
+		grid-row-end: 2;
+		grid-column-end: 2;
+		width: 280px;
+		margin-bottom: 52px;
+		margin-left: calc(50% - 490px);
+		background-image: url("assets/46886ef5f12e400bba557df3ddbe8f50520ce37dc3d42958a309afafccdcf979.png");
+		background-size: contain;
+		background-position: center center;
+		background-repeat: no-repeat;
+	}
+	.thankyou-heading {
+		color: rgb(255, 255, 255);
+		font-family: "fredericka the great", fantasy;
+		font-weight: 400;
+		line-height: normal;
+		margin-top: 85px;
+		margin-left: calc(50% - 490px);
+		position: relative;
+		left: 244px;
+		grid-row-end: 2;
+		grid-column-end: 2;
+	}
+	.thankyou-image-2 {
+		position: relative;
+		left: 772px;
+		grid-row-end: 2;
+		grid-column-end: 2;
+		width: 155px;
+		height: 108px;
+		margin-top: 116px;
+		margin-bottom: 54px;
+		margin-left: calc(50% - 490px);
+		background-image: url("assets/1f452d3d0f0700bc0df191bf9f612aff50e91b4bf1f931dd244848e942ad4d9f.png");
+		background-position: center;
+		background-size: cover;
+	}
+	.thankyou-heading-2 {
+		color: rgb(51, 51, 51);
+		font-family: "fredericka the great", fantasy;
+		font-size: 30px;
+		font-weight: 400;
+		margin-top: 5px;
+		margin-left: calc(50% - 490px);
+		position: relative;
+		left: 244px;
+		grid-row-end: 3;
+		grid-column-end: 2;
+	}
+	.thankyou-link {
+		position: relative;
+		left: 355px;
+		grid-row-end: 3;
+		grid-column-end: 2;
+		width: 136px;
+		height: 48px;
+		margin-top: 2px;
+		margin-left: calc(50% - 490px);
+		justify-content: center;
+		color: rgb(51, 51, 51);
+		cursor: pointer;
+		font-family: "fredericka the great", fantasy;
+		font-size: 30px;
+		transition: color 0.4s;
+	}
+	.thankyou-link:hover {
+		color: rgb(114, 114, 114);
+	}
+	.thankyou-image-3 {
+		position: relative;
+		left: 491px;
+		grid-row-end: 3;
+		grid-column-end: 2;
+		width: 20px;
+		height: 49px;
+		margin-left: calc(50% - 490px);
+		background-image: url("assets/60ae56082c7546da81d396755ae8ca345177cf5658b60800fbce4bba26d794d6.png");
+		background-position: center;
+		background-size: cover;
+	}
+	.thankyou-group-2 {
+		position: relative;
+		left: 521px;
+		grid-row-end: 3;
+		grid-column-end: 2;
+		height: 48px;
+		margin-top: 2px;
+		margin-left: calc(50% - 490px);
+	}
+	.thankyou-link-2 {
+		position: absolute;
+		top: 0px;
+		bottom: 0px;
+		color: rgb(51, 51, 51);
+		cursor: pointer;
+		font-family: "fredericka the great", fantasy;
+		font-size: 30px;
+		transition: color 0.4s;
+	}
+	.thankyou-group-2:hover .thankyou-link-2 {
+		color: rgb(114, 114, 114);
+	}
+	.thankyou-image-4 {
+		position: relative;
+		left: 664px;
+		grid-row-end: 3;
+		grid-column-end: 2;
+		width: 20px;
+		height: 47px;
+		margin-top: 2px;
+		margin-left: calc(50% - 490px);
+		background-image: url("assets/1bb0e08c4f82138016bee7e0cf9438eff2f6d6585582d8fede0263a3c2738fa3.png");
+		background-position: center;
+		background-size: cover;
+	}
+	.thankyou-link-3 {
+		position: relative;
+		left: 684px;
+		grid-row-end: 3;
+		grid-column-end: 2;
+		width: 130px;
+		height: 48px;
+		margin-bottom: 13px;
+		margin-left: calc(50% - 490px);
+		justify-content: center;
+		color: rgb(51, 51, 51);
+		cursor: pointer;
+		font-family: "fredericka the great", fantasy;
+		font-size: 30px;
+		transition: color 0.4s;
+	}
+	.thankyou-link-3:hover {
+		color: rgb(114, 114, 114);
+	}
 }

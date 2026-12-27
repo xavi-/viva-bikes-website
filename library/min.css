@@ -1,4 +1,4 @@
-@layer defaults, components, theme, utilities;
+@layer defaults, components, theme, page, utilities;
 
 /* Theme layer excluded — apps supply their own @layer theme */
 
@@ -92,13 +92,13 @@
 
 		/* Light Mode Colors (OKLCH Space) */
 		--color-primary: oklch(60% 0.22 280);
-		--color-primary-light: oklch(95% 0.03 280);
-		--color-primary-dark: oklch(45% 0.22 280);
+		--color-primary-light: oklch(from var(--color-primary) 0.95 calc(c * 0.1364) h);
+		--color-primary-dark: oklch(from var(--color-primary) calc(l - 0.15) c h);
 		--color-text-on-primary: oklch(100% 0 0);
 
 		--color-accent: oklch(75% 0.15 150);
-		--color-accent-light: oklch(96% 0.03 150);
-		--color-accent-dark: oklch(55% 0.15 150);
+		--color-accent-light: oklch(from var(--color-accent) 0.96 calc(c * 0.2) h);
+		--color-accent-dark: oklch(from var(--color-accent) calc(l - 0.2) c h);
 		--color-text-on-accent: oklch(15% 0.05 150);
 
 		--color-bg-main: oklch(98% 0.01 280);
@@ -1039,6 +1039,40 @@
 			box-shadow: var(--shadow-inner);
 		}
 
+		&.is-flush .carousel {
+			gap: 0;
+		}
+
+		&.is-flush .carousel-item,
+		.carousel-item.is-flush {
+			padding: 0;
+			min-height: 0;
+			background-color: transparent;
+			color: inherit;
+			box-shadow: none;
+			overflow: hidden;
+
+			& > a:has(> :is(img, video, picture)) {
+				display: block;
+				width: 100%;
+				height: 100%;
+			}
+
+			& > :is(img, video, picture),
+			& > a > :is(img, video, picture),
+			& > picture > img,
+			& > a > picture > img {
+				display: block;
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+			}
+		}
+
+		&.is-flush .carousel-item {
+			border-radius: 0;
+		}
+
 		.carousel-control {
 			position: absolute;
 			top: 50%;
@@ -1728,6 +1762,7 @@
 	input[type="tel"],
 	input[type="url"],
 	input[type="search"],
+	input:is([type="date"], [type="datetime-local"], [type="month"], [type="time"], [type="week"]),
 	select,
 	textarea {
 		padding: var(--control-padding-block) var(--control-padding-inline);
@@ -1766,6 +1801,7 @@
 	input[type="tel"],
 	input[type="url"],
 	input[type="search"],
+	input:is([type="date"], [type="datetime-local"], [type="month"], [type="time"], [type="week"]),
 	textarea,
 	form select,
 	.form-group select,
@@ -1962,14 +1998,14 @@
 	}
 	/* Shared control sizes; native checkboxes, radios and sliders keep their own geometry. */
 	:where(:root:not([data-min-controls="class"])) :where(button, input[type="button"], input[type="submit"], input[type="reset"]).is-sm,
-	:is(.button, input:not([type]), input[type="text"], input[type="email"], input[type="password"], input[type="number"], input[type="tel"], input[type="url"], input[type="search"], select, textarea).is-sm {
+	:is(.button, input:not([type]), input[type="text"], input[type="email"], input[type="password"], input[type="number"], input[type="tel"], input[type="url"], input[type="search"], input:is([type="date"], [type="datetime-local"], [type="month"], [type="time"], [type="week"]), select, textarea).is-sm {
 		--control-padding-block: var(--spacing-xs);
 		--control-padding-inline: var(--spacing-sm);
 		--control-font-size: var(--font-size-xs);
 		--control-radius: var(--border-radius-xs);
 	}
 	:where(:root:not([data-min-controls="class"])) :where(button, input[type="button"], input[type="submit"], input[type="reset"]).is-lg,
-	:is(.button, input:not([type]), input[type="text"], input[type="email"], input[type="password"], input[type="number"], input[type="tel"], input[type="url"], input[type="search"], select, textarea).is-lg {
+	:is(.button, input:not([type]), input[type="text"], input[type="email"], input[type="password"], input[type="number"], input[type="tel"], input[type="url"], input[type="search"], input:is([type="date"], [type="datetime-local"], [type="month"], [type="time"], [type="week"]), select, textarea).is-lg {
 		--control-padding-block: var(--spacing-md);
 		--control-padding-inline: var(--spacing-lg);
 		--control-font-size: var(--font-size-lg);
@@ -3454,44 +3490,64 @@
 		--anim-out-opacity: 0;
 	}
 
-	/* Translation Utilities (Defaults to 30px offset) */
+	/* Translation Utilities (Defaults to 30px via --anim-distance) */
+	/* Direction is per element; only --anim-distance inherits. */
+	[anim] {
+		--anim-translate-x: initial;
+		--anim-translate-y: initial;
+		--anim-in-translate-x: initial;
+		--anim-in-translate-y: initial;
+		--anim-out-translate-x: initial;
+		--anim-out-translate-y: initial;
+	}
 	[anim~="up"] {
-		--anim-translate-y: 30px;
+		--anim-translate-y: var(--anim-distance, 30px);
 	}
 	[anim~="down"] {
-		--anim-translate-y: -30px;
+		--anim-translate-y: calc(var(--anim-distance, 30px) * -1);
 	}
 	[anim~="left"] {
-		--anim-translate-x: 30px;
+		--anim-translate-x: var(--anim-distance, 30px);
 	}
 	[anim~="right"] {
-		--anim-translate-x: -30px;
+		--anim-translate-x: calc(var(--anim-distance, 30px) * -1);
 	}
 
 	[anim~="in-up"] {
-		--anim-in-translate-y: 30px;
+		--anim-in-translate-y: var(--anim-distance, 30px);
 	}
 	[anim~="in-down"] {
-		--anim-in-translate-y: -30px;
+		--anim-in-translate-y: calc(var(--anim-distance, 30px) * -1);
 	}
 	[anim~="in-left"] {
-		--anim-in-translate-x: 30px;
+		--anim-in-translate-x: var(--anim-distance, 30px);
 	}
 	[anim~="in-right"] {
-		--anim-in-translate-x: -30px;
+		--anim-in-translate-x: calc(var(--anim-distance, 30px) * -1);
 	}
 
 	[anim~="out-up"] {
-		--anim-out-translate-y: 30px;
+		--anim-out-translate-y: calc(var(--anim-distance, 30px) * -1);
 	}
 	[anim~="out-down"] {
-		--anim-out-translate-y: -30px;
+		--anim-out-translate-y: var(--anim-distance, 30px);
 	}
 	[anim~="out-left"] {
-		--anim-out-translate-x: 30px;
+		--anim-out-translate-x: calc(var(--anim-distance, 30px) * -1);
 	}
 	[anim~="out-right"] {
-		--anim-out-translate-x: -30px;
+		--anim-out-translate-x: var(--anim-distance, 30px);
+	}
+
+	/* Translation Distance Utilities */
+	[anim~="short"] {
+		--anim-distance: 12px;
+	}
+	[anim~="long"] {
+		--anim-distance: 60px;
+	}
+	[anim~="full"] {
+		--anim-distance: 100%;
 	}
 
 	/* Scaling Utilities (Defaults to 0.7 for shrink, 1.3 for grow) */
@@ -4124,6 +4180,7 @@
 		input[type="tel"],
 		input[type="url"],
 		input[type="search"],
+		input:is([type="date"], [type="datetime-local"], [type="month"], [type="time"], [type="week"]),
 		select,
 		textarea
 	) {
@@ -5996,6 +6053,7 @@
 			input[type="tel"],
 			input[type="url"],
 			input[type="search"],
+			input:is([type="date"], [type="datetime-local"], [type="month"], [type="time"], [type="week"]),
 			select,
 			textarea
 		) {
@@ -6894,6 +6952,7 @@
 			input[type="tel"],
 			input[type="url"],
 			input[type="search"],
+			input:is([type="date"], [type="datetime-local"], [type="month"], [type="time"], [type="week"]),
 			select,
 			textarea
 		) {
