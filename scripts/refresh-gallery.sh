@@ -1,5 +1,5 @@
 #!/bin/bash
-# Fetch new Instagram photos and publish them. launchd runs this on the 1st of each month.
+# Fetch new Instagram photos and publish them. A T3 Code scheduled task runs this monthly.
 # Works in a temporary checkout of origin/main, so local edits are never touched or published.
 set -uo pipefail
 
@@ -14,7 +14,6 @@ trap cleanup EXIT
 
 fail() {
 	echo "FAILED: $1"
-	osascript -e "display notification \"$1\" with title \"Viva Bikes gallery refresh failed\""
 	exit 1
 }
 
@@ -44,4 +43,4 @@ else
 	echo "Published"
 fi
 
-[[ $status == 0 ]] || fail "Some photos could not be fetched. See the log."
+[[ $status == 0 ]] || fail "Some photos could not be fetched."
