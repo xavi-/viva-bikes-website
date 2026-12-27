@@ -24,7 +24,9 @@ interface GalleryPost {
 }
 
 interface PlaywrightPage {
-	goto(url: string, opts?: Record<string, unknown>): Promise<unknown>;
+	goto(url: string, opts?: Record<string, unknown>): Promise<{ status(): number } | null>;
+	url(): string;
+	title(): Promise<string>;
 	waitForSelector(selector: string, opts?: Record<string, unknown>): Promise<unknown>;
 	waitForTimeout(ms: number): Promise<void>;
 	evaluate<T, A = undefined>(fn: (arg: A) => T, arg?: A): Promise<T>;
@@ -84,7 +86,7 @@ function sha256(buf: Buffer): string {
 async function scrapeAccount(page: PlaywrightPage, handle: string, maxScrolls = 4): Promise<ScrapedPost[]> {
 	const url = `https://www.instagram.com/${handle}/`;
 	console.log(`Fetching @${handle}...`);
-	await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30000 });
+	const res = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30000 });
 	await page.waitForSelector('a[href*="/p/"] img, a[href*="/reel/"] img', { timeout: 15000 }).catch(() => {});
 	await page.waitForTimeout(1500);
 
@@ -125,6 +127,11 @@ async function scrapeAccount(page: PlaywrightPage, handle: string, maxScrolls = 
 		if (seen.size === prevCount) break;
 	}
 
+	// Instagram can block with an error status, a login redirect, or an empty 200 page
+	const status = res?.status();
+	if (!seen.size || status !== 200) {
+		console.error(`  HTTP ${status} at ${page.url()} ("${await page.title()}")`);
+	}
 	console.log(`  Found ${seen.size} posts for @${handle}`);
 	return [...seen.values()];
 }
@@ -347,39 +354,49 @@ async function main(): Promise<void> {
 	});
 	const page = await context.newPage();
 
-	const scraped: ScrapedPost[] = [];
+	const scraped = new Map<string, ScrapedPost[]>();
 	try {
 		for (const handle of targetHandles) {
-			const items = await scrapeAccount(page, handle);
-			scraped.push(...items);
+			const items = await scrapeAccount(page, handle).catch((err: unknown) => {
+				console.error(`  Could not load @${handle}:`, err);
+				return [];
+			});
+			scraped.set(handle, items);
 		}
 	} finally {
 		await browser.close();
 	}
 
+	const existing: GalleryPost[] = fs.existsSync(POSTS_JSON) ? JSON.parse(fs.readFileSync(POSTS_JSON, "utf8")) : [];
 	const posts: GalleryPost[] = [];
 	const seenCodes = new Set<string>();
-	for (const item of scraped) {
-		if (seenCodes.has(item.shortcode)) continue;
-		seenCodes.add(item.shortcode);
-		const downloaded = await downloadImage(item, refresh);
-		if (!downloaded) continue;
-		posts.push({
-			handle: item.handle,
-			handle_label: `@${item.handle}`,
-			shortcode: item.shortcode,
-			post_url: item.post_url,
-			image_src: downloaded.src,
-			alt: item.alt,
-			hash: downloaded.hash
-		});
-	}
-
-	if (!posts.length && fs.existsSync(POSTS_JSON)) {
-		console.warn("No new posts fetched; keeping existing posts.json.");
-		const existing = JSON.parse(fs.readFileSync(POSTS_JSON, "utf8")) as GalleryPost[];
-		fs.writeFileSync(GALLERY_HTML, buildGalleryHtml(existing, targetHandles));
-		return;
+	for (const [handle, items] of scraped) {
+		if (!items.length) {
+			console.error(`No posts fetched for @${handle}; keeping its existing photos.`);
+			process.exitCode = 1;
+			posts.push(...existing.filter((p) => p.handle === handle));
+			continue;
+		}
+		for (const item of items) {
+			if (seenCodes.has(item.shortcode)) continue;
+			seenCodes.add(item.shortcode);
+			const downloaded = await downloadImage(item, refresh);
+			if (!downloaded) {
+				process.exitCode = 1;
+				const old = existing.find((p) => p.shortcode === item.shortcode);
+				if (old) posts.push(old);
+				continue;
+			}
+			posts.push({
+				handle: item.handle,
+				handle_label: `@${item.handle}`,
+				shortcode: item.shortcode,
+				post_url: item.post_url,
+				image_src: downloaded.src,
+				alt: item.alt,
+				hash: downloaded.hash
+			});
+		}
 	}
 
 	fs.writeFileSync(POSTS_JSON, JSON.stringify(posts, null, "\t") + "\n");
