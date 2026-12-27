@@ -2,7 +2,7 @@ name: Update Instagram Gallery
 
 on:
   schedule:
-    - cron: "0 14 * * 0"
+    - cron: "0 14 1 * *"
   workflow_dispatch:
 
 permissions:
